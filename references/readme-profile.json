@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 155｜One-point Perspective Light Wash: redraws the key structure of a photo as a one-point-perspective interior or architectural hand rendering — fine, restrained pen line work for walls, furniture, doors, windows, plants and the main subject, then a very pale, transparent watercolour wash in 2–4 softened colours from the photo (off-white, light grey, wood, pale green, gentle warm tones) — kept small within a large quiet whitespace, with a few small titles, notes or numbers. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-155 or asks for interior line-and-wash, architectural sketch or one-point perspective drawing from a photo.",
-  "short_description": "一点透视淡彩志：把照片画成一点透视的钢笔线稿室内效果图，再铺一层极淡的水彩",
+  "short_description": "漂浮的街角·钢笔淡彩·建筑方案图：把照片画成一点透视的钢笔线稿室内效果图，再铺一层极淡的水彩",
   "zh-CN": {
-    "name": "一点透视淡彩志",
+    "name": "漂浮的街角·钢笔淡彩·建筑方案图",
+    "old_name": "一点透视淡彩志",
+    "open": "细钢笔在纸面沙沙勾出屋檐，再扫一层淡彩，浓烈的风景就退成了纸上一小块。",
+    "points": [
+      {
+        "title": "斜线把视线带向售货机",
+        "text": "雪地售货机那张，左上角写着「Quiet Blue Hour」，说的是安静的蓝调时刻。眼睛先停在字上，再往下，公路和电线杆斜着往里收。这几道斜线把视线带向红机箱和雪山。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "便利店成了建筑提案",
+        "text": "正面罗森那张，店面左边的钢笔线越画越淡，融进纸白里。左下角排着四个小色块，标出配色。靠这两处，营业的便利店成了没动工的设计稿。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "提示词里的「线稿淡彩」，管的是线和色的分工。细钢笔定轮廓，淡彩只轻扫一层。写提示词时把线写细、颜色写淡，边缘淡进纸白就行。",
+    "trick_prompt": "建筑线稿淡彩，米白纸底大留白；细钢笔勾结构与一点透视，浅色轻扫，边缘淡进纸白，配细衬线短标题。",
+    "when": "带建筑或道路纵深的旅行照最合适：街角便利店、湖畔老房子、雪地售货机。",
     "tagline": "把照片画成一张一点透视的钢笔线稿，再轻轻铺一层极淡的水彩。",
     "look": "画面像室内设计师的手绘效果图：用细而克制的钢笔线勾出一点透视的空间结构，墙、门窗、家具、植物和主体都画得清楚，再用很浅、很透的淡彩轻轻铺色。颜色从照片取 2–4 种，以米白、浅灰、木色、浅绿和柔和暖色为底，清新安静。图只占一小块，周围是大片留白。留白里放少量标题、注释或编号。",
     "traits": [
