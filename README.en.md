@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 155｜One-point Perspective Light Wash
+# XXD Panel 155｜Floating Street Corner · Pen and Wash · Architectural Proposal
 
 **Draws your photo as a one-point-perspective pen sketch with a very pale watercolour wash.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A fine pen sketches out the rooflines, then a light wash glides over them. The vivid scene settles into a small patch on the page.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Diagonals lead to the vending machine"><br><strong>Diagonals lead to the vending machine</strong><br>The snowy vending machine scene has “Quiet Blue Hour” in the upper left. Your eye pauses at the words, then moves down as the road and utility poles angle inward. Those diagonals draw your eye towards the red machine and the snowy mountain.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A convenience store becomes an architectural proposal"><br><strong>A convenience store becomes an architectural proposal</strong><br>In the front-facing convenience store scene, the linework on the left side of the shop fades into the white of the page. Four small colour swatches sit at the bottom left to show the palette. Together, these details turn the working convenience store into an architectural proposal for a building yet to be built.</td>
+  </tr>
+</table>
+
+**Steal this trick:** In the prompt, “line and light wash” sets how line and colour work together. A fine pen defines the outlines; a light wash adds just a touch of colour. In your prompt, ask for fine lines and pale colour, with the edges fading into the white of the paper.
+
+Copy this line:
+
+> Architectural line drawing with pen and wash, warm white paper and generous negative space; fine pen lines define the structure in one-point perspective, a light wash of pale colour, edges fading into the white of the paper, with a short title in a fine serif typeface.
+
+**When to use it:** Best for travel photos with buildings or roads receding into the distance: a corner shop, an old house by a lake, or a vending machine in the snow.
+
+**Formerly:** One-point Perspective Light Wash<br>**Keywords:** One-point perspective · Pen line work · Pale watercolour · Interior rendering · Generous whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 155 prompt.
 
-- **What it looks like:** The result looks like an interior designer's hand rendering: fine, restrained pen lines set out a one-point-perspective space, with walls, doors, windows, furniture, plants and the main subject drawn clearly, then a very light, transparent wash of colour laid over them. Two to four colours from the photo sit on a base of off-white, light grey, wood, pale green and soft warm tones, fresh and quiet. The drawing fills only a small part of the page, surrounded by white space. A few small titles, notes or numbers sit in that space.
-- **Keywords:** One-point perspective · Pen line work · Pale watercolour · Interior rendering · Generous whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

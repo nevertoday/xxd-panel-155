@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 155｜One-point Perspective Light Wash: redraws the key structure of a photo as a one-point-perspective interior or architectural hand rendering — fine, restrained pen line work for walls, furniture, doors, windows, plants and the main subject, then a very pale, transparent watercolour wash in 2–4 softened colours from the photo (off-white, light grey, wood, pale green, gentle warm tones) — kept small within a large quiet whitespace, with a few small titles, notes or numbers. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-155 or asks for interior line-and-wash, architectural sketch or one-point perspective drawing from a photo.",
+  "skill_description": "XXD Panel 155｜Floating Street Corner · Pen and Wash · Architectural Proposal: redraws the key structure of a photo as a one-point-perspective interior or architectural hand rendering — fine, restrained pen line work for walls, furniture, doors, windows, plants and the main subject, then a very pale, transparent watercolour wash in 2–4 softened colours from the photo (off-white, light grey, wood, pale green, gentle warm tones) — kept small within a large quiet whitespace, with a few small titles, notes or numbers. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-155 or asks for interior line-and-wash, architectural sketch or one-point perspective drawing from a photo. Formerly One-point Perspective Light Wash.",
   "short_description": "漂浮的街角·钢笔淡彩·建筑方案图：把照片画成一点透视的钢笔线稿室内效果图，再铺一层极淡的水彩",
   "zh-CN": {
     "name": "漂浮的街角·钢笔淡彩·建筑方案图",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "One-point Perspective Light Wash",
+    "name": "Floating Street Corner · Pen and Wash · Architectural Proposal",
+    "old_name": "One-point Perspective Light Wash",
+    "open": "A fine pen sketches out the rooflines, then a light wash glides over them. The vivid scene settles into a small patch on the page.",
+    "points": [
+      {
+        "title": "Diagonals lead to the vending machine",
+        "text": "The snowy vending machine scene has “Quiet Blue Hour” in the upper left. Your eye pauses at the words, then moves down as the road and utility poles angle inward. Those diagonals draw your eye towards the red machine and the snowy mountain.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "A convenience store becomes an architectural proposal",
+        "text": "In the front-facing convenience store scene, the linework on the left side of the shop fades into the white of the page. Four small colour swatches sit at the bottom left to show the palette. Together, these details turn the working convenience store into an architectural proposal for a building yet to be built.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "In the prompt, “line and light wash” sets how line and colour work together. A fine pen defines the outlines; a light wash adds just a touch of colour. In your prompt, ask for fine lines and pale colour, with the edges fading into the white of the paper.",
+    "trick_prompt": "Architectural line drawing with pen and wash, warm white paper and generous negative space; fine pen lines define the structure in one-point perspective, a light wash of pale colour, edges fading into the white of the paper, with a short title in a fine serif typeface.",
+    "when": "Best for travel photos with buildings or roads receding into the distance: a corner shop, an old house by a lake, or a vending machine in the snow.",
     "tagline": "Draws your photo as a one-point-perspective pen sketch with a very pale watercolour wash.",
     "look": "The result looks like an interior designer's hand rendering: fine, restrained pen lines set out a one-point-perspective space, with walls, doors, windows, furniture, plants and the main subject drawn clearly, then a very light, transparent wash of colour laid over them. Two to four colours from the photo sit on a base of off-white, light grey, wood, pale green and soft warm tones, fresh and quiet. The drawing fills only a small part of the page, surrounded by white space. A few small titles, notes or numbers sit in that space.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "一点透視の淡彩",
-    "tagline": "写真を一点透視のペン線画にして、ごく淡い水彩をそっと重ねます。",
+    "name": "浮かぶ街角・ペンと淡彩・建築提案図",
+    "old_name": "一点透視の淡彩",
+    "open": "細いペンが紙に屋根の線をさらさら描き、淡彩をひと塗り。鮮やかな風景が、紙の上の小さな一角に収まります。",
+    "points": [
+      {
+        "title": "斜線が自販機へ導く",
+        "text": "雪の自販機の絵では、左上に「Quiet Blue Hour」とあります。目はまず文字に留まり、そこから下へ。道路と電柱の斜線が奥へ伸び、赤い自販機と雪山へ視線を導きます。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "店先が建築提案図に",
+        "text": "正面から見たコンビニの絵では、左側のペン線がだんだん薄くなり、紙の白に溶け込んでいます。左下には4つの小さな色見本が並び、配色を示します。この2つの工夫で、営業中の店が、まだ工事の始まっていない建築の提案図に変わります。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "「線画淡彩」というプロンプトの言葉は、線と色の役割をはっきりさせます。細いペンで輪郭を決め、淡彩は軽くひと塗り。プロンプトでは線を細く、色を淡くし、縁を紙の白へ溶け込ませます。",
+    "trick_prompt": "建築の線画、ペンと淡彩。オフホワイトの紙に大きな余白。細いペンで構造を描き、一点透視で表現する。淡い色を軽くひと塗りし、縁は紙の白へ溶け込ませ、細いセリフ体の短い見出しを添える。",
+    "when": "建物や道の奥行きがある旅行写真にぴったりです。街角のコンビニ、湖畔の古い家、雪原の自販機など。",
+    "tagline": "写真を一点透視のペン線画に描き起こし、ごく淡い水彩をそっと重ねます。",
     "look": "インテリアデザイナーの手描きパースのような仕上がりです。細く控えめなペンの線で一点透視の空間を描き、壁、扉や窓、家具、植物、主役をはっきり描いたうえで、ごく淡く透明な色をそっと重ねます。色は写真から二〜四色、生成り、薄いグレー、木の色、淡い緑、やわらかな暖色を基調に、すがすがしく静かにまとめます。絵は画面の一部だけを占め、まわりは広い余白です。余白には小さなタイトル、注記、番号が少しだけ入ります。",
     "traits": [
       "一点透視",
-      "ペンの線画",
+      "ペン線画",
       "ごく淡い水彩",
-      "インテリアパース",
-      "広い余白"
+      "室内の完成予想図",
+      "広々とした余白"
     ],
     "good": [
       "奥行きのある室内写真：リビング、寝室、カフェ、書店、廊下",
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "1점 투시 담채",
-    "tagline": "사진을 1점 투시 펜 선화로 그리고 아주 옅은 수채를 살짝 입힙니다.",
+    "name": "떠 있는 거리 모퉁이 · 펜과 담채 · 건축 제안도",
+    "old_name": "1점 투시 담채",
+    "open": "가는 펜 선이 종이 위에 처마를 사각사각 그려 내고, 그 위에 옅은 색을 한 겹 얹어요. 짙고 선명하던 풍경이 종이 한구석의 작은 장면으로 차분히 물러나요.",
+    "points": [
+      {
+        "title": "사선이 자판기로 시선을 이끌어요",
+        "text": "눈 덮인 자판기 그림에는 왼쪽 위에 'Quiet Blue Hour'라고 적혀 있어요. 글자에 먼저 눈길이 머문 뒤, 도로와 전봇대의 사선을 따라 시선이 그림 안쪽으로 이어져요. 이 사선들이 빨간 자판기와 설산으로 시선을 이끌어요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "편의점이 건축 제안서가 돼요",
+        "text": "정면으로 보이는 편의점 사진을 바탕으로 한 그림은 매장 왼쪽의 펜 선이 갈수록 옅어져 종이의 흰 여백에 녹아들어요. 왼쪽 아래에는 작은 색 네모 네 개가 놓여 배색을 보여 줘요. 이 두 부분 덕분에 영업 중인 편의점이 아직 공사를 시작하기 전의 설계도처럼 보여요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "프롬프트의 '선화 담채'는 선과 색의 역할을 나눠요. 가는 펜으로 윤곽을 잡고, 옅은 색은 한 겹만 가볍게 얹어요. 프롬프트에는 선은 가늘게, 색은 옅게 적고 가장자리는 종이의 흰색으로 스며들게 하면 돼요.",
+    "trick_prompt": "건축 선화 담채, 미색 종이 바탕에 넓은 여백; 가는 펜으로 구조와 1점 투시를 그리고, 옅은 색을 가볍게 한 겹 얹어 가장자리가 종이의 흰색으로 스며드는 표현, 가는 세리프체의 짧은 제목",
+    "when": "건물이나 도로의 깊이감이 담긴 여행 사진에 잘 어울려요. 거리 모퉁이의 편의점, 호숫가의 오래된 집, 눈밭의 자판기 같은 장면이에요.",
+    "tagline": "사진을 1점 투시의 펜 선화로 옮긴 뒤, 아주 옅은 수채화를 한 겹 가볍게 얹어요.",
     "look": "인테리어 디자이너가 손으로 그린 투시도처럼 보입니다. 가늘고 절제된 펜 선으로 1점 투시 공간을 잡고 벽, 문과 창, 가구, 식물, 주인공을 또렷하게 그린 뒤, 아주 옅고 투명한 색을 가볍게 얹습니다. 색은 사진에서 두세 가지, 많게는 네 가지를 골라 미색, 연회색, 나무색, 연초록, 부드러운 따뜻한 색을 바탕으로 산뜻하고 조용하게 정리합니다. 그림은 화면의 일부만 차지하고 주변은 넓은 여백입니다. 여백에는 작은 제목, 주석, 번호가 조금 들어갑니다.",
     "traits": [
       "1점 투시",
       "펜 선화",
-      "아주 옅은 수채",
-      "인테리어 투시도",
+      "아주 옅은 수채화",
+      "실내 투시도",
       "넓은 여백"
     ],
     "good": [
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "منظور النقطة الواحدة بألوان مخففة",
-    "tagline": "يرسم صورتك بخطوط قلم بمنظور النقطة الواحدة، مع غسلة ألوان مائية باهتة جداً.",
+    "name": "زاوية شارع عائمة · حبر وألوان مائية خفيفة · مقترح معماري",
+    "old_name": "منظور النقطة الواحدة بألوان مخففة",
+    "open": "يرسم قلم الحبر الرفيع حواف السقف بهدوء فوق الورق، ثم تمرّ طبقة لون خفيفة. هكذا تنكمش المناظر القوية إلى مساحة صغيرة على الصفحة.",
+    "points": [
+      {
+        "title": "الخطوط المائلة تقود العين إلى آلة البيع",
+        "text": "في صورة آلة البيع وسط الثلج، يظهر في أعلى اليسار العنوان «Quiet Blue Hour». تستقر العين أولاً على الكلمات، ثم تتبع الطريق وأعمدة الكهرباء وهي تمتد مائلة نحو العمق. تقود هذه الخطوط النظر إلى الصندوق الأحمر والجبل ذي القمة الثلجية.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "المتجر يصبح مقترحاً معمارياً",
+        "text": "في صورة المتجر المواجه للكاميرا، تخفّ خطوط قلم الحبر على يسار الواجهة تدريجياً حتى تذوب في بياض الورق. وفي أسفل اليسار تصطف أربع رقع لونية صغيرة توضّح لوحة الألوان. بهاتين اللمستين، يبدو المتجر المفتوح كأنه تصميم لم يبدأ بناؤه بعد.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "في عبارة الموجّه «الرسم الخطي بالألوان المخففة»، يتولى الخط واللون مهمتين مختلفتين. يحدّد قلم الحبر الرفيع الخطوط الخارجية، ثم تمرّ الألوان المائية الخفيفة بطبقة واحدة رقيقة. عند كتابة الموجّه، اطلب خطوطاً رفيعة وألواناً خافتة، ودع الحواف تبهت حتى بياض الورق.",
+    "trick_prompt": "رسم معماري بالحبر وألوان مائية خفيفة، خلفية ورقية عاجية ومساحات واسعة من البياض؛ قلم حبر رفيع يرسم البنية ومنظوراً بنقطة واحدة، ألوان فاتحة تمرّ بخفة، حواف تبهت إلى بياض الورق، عنوان قصير بخط ذي زوائد رفيعة.",
+    "when": "تلائم هذه المعالجة صور السفر ذات المباني أو الطرق الممتدة إلى العمق: متجر عند زاوية شارع، بيت قديم قرب بحيرة، أو آلة بيع في الثلج.",
+    "tagline": "يرسم صورتك كمسودة بالحبر بمنظور نقطة واحدة، ثم يمرّر عليها طبقة خفيفة جداً من الألوان المائية.",
     "look": "تبدو النتيجة كرسم يدوي لمصمم داخلي: خطوط قلم رفيعة ومتحفظة تبني فضاءً بمنظور النقطة الواحدة، فتظهر الجدران والأبواب والنوافذ والأثاث والنباتات والعنصر الرئيسي بوضوح، ثم تُمدّ فوقها غسلة لونية خفيفة وشفافة جداً. تُؤخذ من الصورة لونان إلى أربعة ألوان على أساس من الأبيض المصفرّ والرمادي الفاتح ولون الخشب والأخضر الباهت والألوان الدافئة الناعمة، بطابع منعش وهادئ. لا يشغل الرسم إلا جزءاً صغيراً من الصفحة، وحوله مساحة بيضاء واسعة. وفيها عناوين أو ملاحظات أو أرقام صغيرة قليلة.",
     "traits": [
-      "منظور النقطة الواحدة",
-      "رسم بالقلم",
-      "ألوان مائية باهتة",
-      "رسم داخلي",
-      "فراغ واسع"
+      "منظور نقطة واحدة",
+      "رسم خطي بالحبر",
+      "ألوان مائية خفيفة جداً",
+      "رسم منظور داخلي",
+      "مساحات واسعة من البياض"
     ],
     "good": [
       "صور داخلية فيها عمق: غرفة معيشة، غرفة نوم، مقهى، مكتبة، ممر",

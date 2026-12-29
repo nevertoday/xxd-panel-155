@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 155"
   short_description: "漂浮的街角·钢笔淡彩·建筑方案图：把照片画成一点透视的钢笔线稿室内效果图，再铺一层极淡的水彩"
-  default_prompt: "Use $xxd-panel-155 to turn my photo into One-point Perspective Light Wash artwork."
+  default_prompt: "Use $xxd-panel-155 to turn my photo into Floating Street Corner artwork."
